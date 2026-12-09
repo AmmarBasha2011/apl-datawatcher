@@ -1,20 +1,20 @@
 {
-  "name": "datawatcher",
-  "package": "datawatcher",
-  "version": "1.0.0",
-  "title": "مكتبة datawatcher — مكتبة datawatcher للغة APL للغة APL",
-  "description": "مكتبة datawatcher للغة APL. كلمات عربية للغة APL تلف حزمة datawatcher.",
-  "entry": "datawatcher_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "datawatcher"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "datawatcher"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-datawatcher"
+ "name": "datawatcher",
+ "package": "datawatcher",
+ "version": "1.0.0",
+ "title": "مكتبة datawatcher للغة APL",
+ "description": "مكتبة datawatcher للغة APL. كلمات عربية للغة APL تلف حزمة datawatcher.",
+ "entry": "datawatcher_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "datawatcher"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "datawatcher"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-datawatcher"
 }
