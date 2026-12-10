@@ -3,7 +3,7 @@
  "package": "datawatcher",
  "version": "1.0.0",
  "title": "مكتبة datawatcher للغة APL",
- "description": "مكتبة datawatcher للغة APL. كلمات عربية للغة APL تلف حزمة datawatcher.",
+ "description": "مراقبة تغيّر البيانات وتسجيلها بأسماء عربية: الإيقاف والمسح.",
  "entry": "datawatcher_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
